@@ -1,5 +1,5 @@
-# Godot 4+ specific ignores
-.godot/
-/android/
-
-.vscode
+__pycache__/
+.idea/
+0.0/data
+0.0/*.s
+0.0/*.exe
